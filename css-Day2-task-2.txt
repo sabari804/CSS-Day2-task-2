@@ -1,0 +1,193 @@
+{
+font-size: 25px;
+  letter-spacing: 2px;
+}
+.product-price {
+  color: #39c9ce;
+  font-size: 30px;
+  font-weight: bold;
+  margin: 8px 0;
+}
+.product-description {
+  color: #cbd3df;
+  margin-bottom: 20px;
+}
+.product-actions {
+  display: grid;
+  gap: 10px;
+}
+.product-actions button {
+  padding: 12px;
+  border: 0;
+  border-radius: 7px;
+  background: #39b8d2;
+  color: #10263a;
+  font-weight: bold;
+  text-transform: uppercase;
+  cursor: pointer;
+}
+.product-actions button + button {
+  background: #e8edf2;
+}
+
+.developer-card {
+  padding: 35px;
+  border-radius: 22px;
+  color: white;
+  background: linear-gradient(110deg, #281d2e, #d73542 48%, #e8a32d);
+  max-width: 760px;
+  margin: auto;
+}
+.developer-top {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+}
+.avatar {
+  width: 52px;
+  height: 52px;
+  border-radius: 14px;
+  display: grid;
+  place-items: center;
+  background: rgba(255, 255, 255, 0.2);
+  font-size: 25px;
+  font-weight: bold;
+}
+.developer-top small,
+.developer-bottom small {
+  letter-spacing: 2px;
+  opacity: 0.75;
+}
+.developer-top h3 {
+  font-size: 17px;
+}
+.github-mark {
+  margin-left: auto;
+  font-size: 30px;
+}
+.developer-card > h2 {
+  font-size: 48px;
+  margin: 24px 0 6px;
+}
+.developer-desc {
+  max-width: 470px;
+  color: #fff0e9;
+}
+.developer-bottom {
+  display: flex;
+  align-items: end;
+  gap: 28px;
+  margin-top: 28px;
+}
+.developer-bottom div {
+  display: grid;
+}
+.developer-bottom strong {
+  font-size: 25px;
+}
+.language {
+  margin-left: auto;
+  background: #171717;
+  padding: 9px 22px;
+  border-radius: 30px;
+  font-size: 12px;
+  letter-spacing: 1px;
+}
+
+.blog-card {
+  max-width: 520px;
+  margin: auto;
+  background: white;
+  border: 12px solid #172238;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.15);
+}
+.blog-card > img {
+  width: 100%;
+  height: 260px;
+  object-fit: cover;
+  display: block;
+}
+.blog-content {
+  padding: 25px;
+}
+.blog-content h3 {
+  font-size: 29px;
+  margin-bottom: 5px;
+}
+.blog-content > p {
+  color: #3f4652;
+  line-height: 1.7;
+}
+.blog-meta {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  border-top: 1px solid #ddd;
+  margin-top: 22px;
+  padding-top: 18px;
+}
+.blog-meta div {
+  display: grid;
+  gap: 5px;
+}
+.blog-meta small {
+  letter-spacing: 2px;
+  color: #7b8491;
+  font-weight: bold;
+}
+.blog-meta strong {
+  font-size: 13px;
+  letter-spacing: 1px;
+}
+
+footer {
+  text-align: center;
+  padding: 25px;
+  color: #6e7887;
+}
+
+@media (max-width: 700px) {
+  .section {
+    padding: 20px 16px;
+  }
+  .step-pill {
+    min-height: 75px;
+    gap: 14px;
+  }
+  .step-pill span {
+    width: 54px;
+    height: 54px;
+    flex-basis: 54px;
+    font-size: 20px;
+  }
+  .step-pill strong {
+    font-size: 20px;
+  }
+  .stats-grid {
+    grid-template-columns: 1fr;
+  }
+  .stat-card {
+    padding: 20px;
+  }
+  .stat-number {
+    font-size: 50px;
+  }
+  .pricing-card {
+    padding: 42px 25px 28px;
+  }
+  .developer-card {
+    padding: 24px;
+  }
+  .developer-card > h2 {
+    font-size: 38px;
+  }
+  .developer-bottom {
+    flex-wrap: wrap;
+  }
+  .language {
+    margin-left: 0;
+  }
+  .blog-meta {
+    flex-direction: column;
+  }
+}
